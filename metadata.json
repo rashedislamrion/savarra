@@ -1,0 +1,6 @@
+{
+  "name": "SAVARRA — Safari Lodge Investment",
+  "description": "A three-section, scroll-driven editorial landing page for SAVARRA private safari lodge investment featuring a custom WebGL slat renderer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
